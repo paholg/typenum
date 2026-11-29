@@ -387,7 +387,7 @@ impl Add<B1> for UTerm {
     }
 }
 
-/// `UInt<U, B0> + B1 = UInt<U + B1>`
+/// `UInt<U, B0> + B1 = UInt<U, B1>`
 impl<U: Unsigned> Add<B1> for UInt<U, B0> {
     type Output = UInt<U, B1>;
     #[inline]
